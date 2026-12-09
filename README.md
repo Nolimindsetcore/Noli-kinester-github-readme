@@ -3,7 +3,7 @@
 
 # WARNINGS
 ⋆. .✦ ݁˖
-Warnings for this github page : Dark humor , sexual themes and swears. 
+Warnings for this github page : Mentions of drug use , sexual themes and swears. 
 
 Please note that I am a Noli kin but I don't involve myself with the void cult.
 
@@ -49,6 +49,8 @@ Gunfirer
 Zephyrus
 
 Jellybeen
+
+<img width="100" height="100" alt="95d38dfa942ef0a1d4c14370a89feca5" src="https://github.com/user-attachments/assets/2adfcee4-4220-4582-8e36-8a461835b432" />
 
 </details>
 
@@ -114,21 +116,6 @@ https://www.roblox.com/users/4905067350/profile ( I don't have much time to be a
 
 <br>
 
-<details>
-<summary><b>✦ THE GUEST X 7n7 THING. ✦</b></summary>
-
-<br>
-
-For one hating the ship is ok but i have been doxxed and my grandma had to move because of it , its like that plot of hotel transylvania 3 ,
-The dudes Wife is dead and he moves on with the Erica girl. That is fine , it's similar to 1337’s case. He is in forsaken preventing him from seeing his family . yeah he
-misses them and he wont cannonly go with someone else but it's my ship and there's nothing wrong with it. And they are too dads and 1337 is one of the
-few of the robloxians who dont hate 7n7 so it's fine to ship it.
-
-</details>
-
-<br>
-
-<div align="center">
 
 ✦ ─────── ⋆⋅☆⋅⋆ ─────── ✦
 
