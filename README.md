@@ -5,7 +5,7 @@
 ⋆. .✦ ݁˖
 Warnings for this github page : Mentions of drug use , sexual themes and swears. 
 
-Please note that I am a Noli kin but I don't involve myself with the void cult.
+Please note that I am a Noli kin , Noli x Robert void shipper.
 
 <img width="736" height="552" alt="6ec8a7e53bf508aad3b15f3ab0999e88" src="https://github.com/user-attachments/assets/d879386a-f4c2-4798-84f1-88bfa7f8c73c" />
 
