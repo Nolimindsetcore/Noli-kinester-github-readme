@@ -7,7 +7,7 @@ Warnings for this github page : Mentions of drug use , sexual themes and swears.
 
 Please note that I am a Noli kin , Noli x Robert void shipper.
 
-<img width="736" height="552" alt="6ec8a7e53bf508aad3b15f3ab0999e88" src="https://github.com/user-attachments/assets/d879386a-f4c2-4798-84f1-88bfa7f8c73c" />
+<img width="1199" height="728" alt="68eb955b802a27236a2d0ad72b554f21" src="https://github.com/user-attachments/assets/e048ec07-30cb-4abb-94a8-2373e39487f0" />
 
 ### **ABOUT ME*
 
@@ -50,7 +50,7 @@ Zephyrus
 
 Jellybeen
 
-<img width="100" height="100" alt="95d38dfa942ef0a1d4c14370a89feca5" src="https://github.com/user-attachments/assets/2adfcee4-4220-4582-8e36-8a461835b432" />
+<img width="100" height="100" alt="2b9f9bd66f1d22aba4de12e41fa9d166" src="https://github.com/user-attachments/assets/27a53151-53fc-4a74-812c-7eb48326d87c" />
 
 </details>
 
@@ -86,9 +86,7 @@ https://www.roblox.com/users/4905067350/profile ( I don't have much time to be a
 - Please don't flirt with me or make romantic jokes like marriage. I get attached easily, and arguments or losing contact can seriously affect me due to past trust issues.
 - Respect my point of view, and I'll respect yours.
 
-  <img width="736" height="414" alt="3e4478d768f2032f936d4fe715105f69" src="https://github.com/user-attachments/assets/7b13c0b9-2ffc-4a3f-aa9f-404f97094b1c" />
-
-
+ <img width="735" height="382" alt="9954b687fdc8f3da6b63b42290d0bf7c" src="https://github.com/user-attachments/assets/8d5eb7c9-6060-4e73-98bf-36c3eb07df81" />
 </details>
 
 <br>
@@ -121,6 +119,5 @@ https://www.roblox.com/users/4905067350/profile ( I don't have much time to be a
 
 **Zephyrus** **Out**
 
-<img width="736" height="414" alt="8f6c5077939a36ab32b32133337f80c8" src="https://github.com/user-attachments/assets/043ee15f-2c9a-44d1-a0cd-9839d3fdb78a" />
-
+<img width="500" height="497" alt="7ef65fbd261586e8fd43d5ed28a46d7e" src="https://github.com/user-attachments/assets/2ca56536-c1b5-4068-903a-d534ace3adf7" />
 </div>
